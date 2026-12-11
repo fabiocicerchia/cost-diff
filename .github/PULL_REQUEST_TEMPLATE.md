@@ -4,7 +4,7 @@
 
 ## Checklist
 
-- [ ] Tests pass locally (`make test`) and in CI
+- [ ] Tests pass locally and in CI
 - [ ] Docs/examples updated if behavior changed
 - [ ] Commits follow Conventional Commits (changelog is generated automatically)
 - [ ] No secrets committed
