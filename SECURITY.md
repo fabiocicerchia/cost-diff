@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-cost-diff` receives security fixes.
+Only the latest release of `cost-diff` receives security fixes.
 
 ## Reporting a vulnerability
 
